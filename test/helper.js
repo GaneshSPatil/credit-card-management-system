@@ -1,23 +1,21 @@
 // helper.js
 // ---------------------------------------------------------------------------
-// Small helper used by all the tests.
-//
-// We tell the program to use a separate "test-data" folder (so tests never
-// touch the real "data" folder), and we provide a reset() function that wipes
-// that folder so every test starts fresh.
+// Helper used by the tests. It gives back a fresh CreditCardSystem that stores
+// its data in a separate "test-data" folder, wiped clean each time so every
+// test starts from nothing.
 
 const fs = require('fs');
 const path = require('path');
 
+const CreditCardSystem = require('../src/CreditCardSystem');
+
 const TEST_DATA = path.join(__dirname, 'test-data');
 
-// This must be set before the src files read it.
-process.env.DATA_DIR = TEST_DATA;
-
-function reset() {
+function freshSystem() {
   fs.rmSync(TEST_DATA, { recursive: true, force: true });
+  return new CreditCardSystem(TEST_DATA);
 }
 
 module.exports = {
-  reset: reset,
+  freshSystem: freshSystem,
 };
