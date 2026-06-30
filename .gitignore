@@ -1,13 +1,11 @@
 # Dependencies
 node_modules/
 
-# Runtime data produced by the demo / app.
-# The file system *is* the database, but committed data would just be noise.
+# Data files created when the program runs (the file system is our database).
 data/
-bills/
 
-# Test scratch directories
-.test-data/
+# Data files created by the tests.
+test/test-data/
 
 # Logs and OS cruft
 *.log
