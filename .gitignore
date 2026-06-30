@@ -12,3 +12,7 @@ bills/
 # Logs and OS cruft
 *.log
 .DS_Store
+
+# Editor / IDE
+.idea/
+.vscode/
