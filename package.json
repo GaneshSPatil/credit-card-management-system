@@ -1,0 +1,23 @@
+{
+  "name": "credit-card-management-system",
+  "version": "1.0.0",
+  "description": "A file-system backed credit card transaction management system, written as a demonstration of clean, layered Node.js code.",
+  "main": "src/app.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "mocha",
+    "demo": "node index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "filesystem",
+    "credit-card",
+    "transactions",
+    "clean-architecture"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "mocha": "^10.4.0"
+  }
+}

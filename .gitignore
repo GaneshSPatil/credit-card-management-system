@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Runtime data produced by the demo / app.
+# The file system *is* the database, but committed data would just be noise.
+data/
+bills/
+
+# Test scratch directories
+.test-data/
+
+# Logs and OS cruft
+*.log
+.DS_Store
